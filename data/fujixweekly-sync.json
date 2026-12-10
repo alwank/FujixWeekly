@@ -118854,7 +118854,276 @@
       ],
       "status": "not_recipe",
       "recipeParserVersion": 3
+    },
+    "120346": {
+      "sourceUrl": "https://fujixweekly.com/2026/12/10/kodak-portra-160-v2-a-fujifilm-x-t6-film-simulation-recipe/",
+      "title": "Kodak Portra 160 v2 — A Fujifilm X-T6 Film Simulation Recipe",
+      "publishedAt": "2026-12-10T03:13:42+00:00",
+      "modifiedAt": "2026-12-10T03:13:43+00:00",
+      "categories": [
+        "Uncategorized"
+      ],
+      "tags": [
+        "Area Optimal D Range",
+        "Camera blog",
+        "Camera Recipes",
+        "Classic Chrome film simulation",
+        "Classic Chrome Recipe",
+        "Classic Chrome Recipes",
+        "Film Simulation",
+        "Film Simulation recipe",
+        "Film Simulation Recipes",
+        "Fuji blog",
+        "Fuji X Weekly",
+        "Fuji X Weekly blog",
+        "Fuji X Weekly film simulation",
+        "Fuji X Weekly Recipe",
+        "Fujifilm",
+        "Fujifilm blog",
+        "Fujifilm camera blog",
+        "Fujifilm X-T6",
+        "Kodak Portra 160",
+        "Kodak Portra film simulation"
+      ],
+      "status": "recipe",
+      "recipeParserVersion": 3,
+      "recipe": {
+        "id": "fujixweekly:120346",
+        "sourceUrl": "https://fujixweekly.com/2026/12/10/kodak-portra-160-v2-a-fujifilm-x-t6-film-simulation-recipe/",
+        "title": "Kodak Portra 160 v2 — A Fujifilm X-T6 Film Simulation Recipe",
+        "publishedAt": "2026-12-10T03:13:42+00:00",
+        "modifiedAt": "2026-12-10T03:13:43+00:00",
+        "cameraGeneration": "X-Trans V",
+        "categories": [
+          "Uncategorized"
+        ],
+        "tags": [
+          "Area Optimal D Range",
+          "Camera blog",
+          "Camera Recipes",
+          "Classic Chrome film simulation",
+          "Classic Chrome Recipe",
+          "Classic Chrome Recipes",
+          "Film Simulation",
+          "Film Simulation recipe",
+          "Film Simulation Recipes",
+          "Fuji blog",
+          "Fuji X Weekly",
+          "Fuji X Weekly blog",
+          "Fuji X Weekly film simulation",
+          "Fuji X Weekly Recipe",
+          "Fujifilm",
+          "Fujifilm blog",
+          "Fujifilm camera blog",
+          "Fujifilm X-T6",
+          "Kodak Portra 160",
+          "Kodak Portra film simulation"
+        ],
+        "settings": [
+          {
+            "label": "Film Simulation",
+            "value": "Classic Chrome"
+          },
+          {
+            "label": "Grain Effect",
+            "value": "Weak, Small"
+          },
+          {
+            "label": "Color Chrome Effect",
+            "value": "Weak"
+          },
+          {
+            "label": "Color Chrome FX Blue",
+            "value": "Weak"
+          },
+          {
+            "label": "White Balance",
+            "value": "Daylight, +4 Red & -5 Blue"
+          },
+          {
+            "label": "Dynamic Range",
+            "value": "DR200"
+          },
+          {
+            "label": "Color",
+            "value": "0"
+          },
+          {
+            "label": "Sharpness",
+            "value": "-1"
+          },
+          {
+            "label": "High ISO NR",
+            "value": "-4"
+          },
+          {
+            "label": "Clarity",
+            "value": "-2"
+          },
+          {
+            "label": "ISO",
+            "value": "Auto, up to ISO 6400"
+          },
+          {
+            "label": "Exposure Compensation",
+            "value": "+1/3 to +1 (typically)"
+          }
+        ],
+        "exampleImages": [
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55683067237_9040db72f1_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Girl & Sky – Tempe, AZ – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55683068292_61355462d6_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Joy at the Lake – Tempe, AZ – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55684072026_d5f5ed6107_h.jpg?fit=1067%2C1600&ssl=1",
+            "alt": "",
+            "caption": "Paddle Boarding – Tempe, AZ – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55684070866_324174204d_h.jpg?fit=1067%2C1600&ssl=1",
+            "alt": "",
+            "caption": "Sailboat 5243 – Tempe, AZ – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55684473705_41483361e9_h.jpg?fit=1067%2C1600&ssl=1",
+            "alt": "",
+            "caption": "Lake Sailing – Tempe, AZ – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55682375987_3922a837bf_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Brown Water Buoy – Tempe, AZ – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55661258371_a48e75ac0c_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Duck in a Pond – San Diego, CA – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55661381938_d9dcc1e173_h.jpg?fit=1067%2C1600&ssl=1",
+            "alt": "",
+            "caption": "Pond Pickerelweed – San Diego, CA – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55697549076_6fa3d10883_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Clearing Coastal Sky – Coronado, CA – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55661429874_f13e555043_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Covered Jet Ski on a Trailer – Coronado, CA – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55660268667_2aaf95a946_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Cat Pulling Palm Trunk – Coronado, CA – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55661272241_4ce878c832_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Wave Watching – San Diego, CA – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55661466339_359a2285f9_h.jpg?fit=1067%2C1600&ssl=1",
+            "alt": "",
+            "caption": "California Coastline – La Jolla, CA – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55661394658_a41cb216c1_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Sunset Sightseers – San Diego, CA – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55661461519_d31762ecc1_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Setting Sun Over Ocean – San Diego, CA – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55665003125_46ac790169_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Cholla Sunset – Apache Junction, AZ – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55665001680_17a7eecee3_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Golden Hour at Superstition Mountains – Apache Junction, AZ – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55664997830_844c56bd79_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Rainbow Over the Sonoran Desert – Apache Junction, AZ – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55664700123_5853349ab7_h.jpg?fit=1067%2C1600&ssl=1",
+            "alt": "",
+            "caption": "Sonoran Saguaros – Apache Junction, AZ – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55663590872_c1c654a67c_h.jpg?fit=1067%2C1600&ssl=1",
+            "alt": "",
+            "caption": "Saguaro in the Sonoran Desert – Apache Junction, AZ – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55660273522_b1309d0186_h.jpg?fit=1067%2C1600&ssl=1",
+            "alt": "",
+            "caption": "California Tower – San Diego, CA – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55661451904_f020e0e9ff_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Raised Banner – San Diego, CA – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55660283952_e19c9bf2fc_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Open Umbrellas – San Diego, CA – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55661453899_83bfcc2ca7_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Large Bonsai Tree – San Diego, CA – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55661445919_8df2b0a220_h.jpg?fit=1067%2C1600&ssl=1",
+            "alt": "",
+            "caption": "Paintbrush Blossom – San Diego, CA – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55683767035_b354342ffd_h.jpg?fit=1067%2C1600&ssl=1",
+            "alt": "",
+            "caption": "Selecting the Ride Playlist – Phoenix, AZ – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55661435224_6ee3d44f1d_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "BE20 on Short Final – Coronado, CA – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2026/12/55683112132_13bc8f99f3_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Colorful Ferris Wheel – Scottsdale, AZ – Fujifilm X-T6"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2021/03/img_5106.jpg?fit=646%2C250&ssl=1",
+            "alt": "",
+            "caption": ""
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2020/11/apple-app-store-icon-1.png?fit=500%2C174&ssl=1",
+            "alt": "",
+            "caption": ""
+          }
+        ]
+      },
+      "imageParserVersion": 1
     }
   },
-  "updatedAt": "2026-12-09T16:32:52.028Z"
+  "updatedAt": "2026-12-10T18:02:55.661Z"
 }

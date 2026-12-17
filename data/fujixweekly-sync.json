@@ -119123,7 +119123,61 @@
         ]
       },
       "imageParserVersion": 1
+    },
+    "120460": {
+      "sourceUrl": "https://fujixweekly.com/2026/12/16/fujifilm-issues-warning/",
+      "title": "Fujifilm Issues Warning",
+      "publishedAt": "2026-12-16T19:47:50+00:00",
+      "modifiedAt": "2026-12-16T19:47:52+00:00",
+      "categories": [
+        "Uncategorized"
+      ],
+      "tags": [
+        "3rd party firmware",
+        "AI Firmware",
+        "AI Vibe Coding",
+        "Camera blog",
+        "Camera Firmware",
+        "Firmware",
+        "Fuji blog",
+        "Fuji X Weekly",
+        "Fuji X Weekly blog",
+        "Fujifilm",
+        "Fujifilm blog",
+        "Fujifilm Blogger",
+        "Fujifilm camera blog",
+        "Fujifilm Firmware",
+        "Photography blog"
+      ],
+      "status": "not_recipe",
+      "recipeParserVersion": 3
+    },
+    "120484": {
+      "sourceUrl": "https://fujixweekly.com/2026/12/17/dpreview-makes-fujifilm-x-t6-autofocus-discovery/",
+      "title": "DPReview Makes Fujifilm X-T6 Autofocus Discovery",
+      "publishedAt": "2026-12-17T02:34:59+00:00",
+      "modifiedAt": "2026-12-17T02:44:27+00:00",
+      "categories": [
+        "Uncategorized"
+      ],
+      "tags": [
+        "autofocus",
+        "Camera blog",
+        "DPReview",
+        "Fuji blog",
+        "Fuji X Weekly",
+        "Fuji X Weekly blog",
+        "Fujifilm",
+        "Fujifilm autofocus",
+        "Fujifilm blog",
+        "Fujifilm Blogger",
+        "Fujifilm camera blog",
+        "Fujifilm X-T6",
+        "Photography blog"
+      ],
+      "status": "not_recipe",
+      "recipeParserVersion": 3
     }
   },
-  "updatedAt": "2026-12-16T14:17:39.866Z"
+  "updatedAt": "2026-12-17T09:43:56.272Z"
 }

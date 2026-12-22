@@ -1,5 +1,105 @@
 [
   {
+    "id": "fujixweekly:120509",
+    "sourceUrl": "https://fujixweekly.com/2026/12/22/bewaremyfortia-a-fujifilm-x-t6-film-simulation-recipe/",
+    "title": "BewareMyFortia — A Fujifilm X-T6 Film Simulation Recipe",
+    "publishedAt": "2026-12-22T05:45:03+00:00",
+    "modifiedAt": "2026-12-22T05:45:04+00:00",
+    "cameraGeneration": "See source",
+    "categories": [
+      "Uncategorized"
+    ],
+    "tags": [
+      "BewareMyFortia",
+      "bewaremyfuji",
+      "BewareMyVelvia",
+      "Camera blog",
+      "Cross Process",
+      "Film Simulation",
+      "Film Simulation recipe",
+      "Film Simulation Recipes",
+      "Forte Chrome",
+      "Forte Chrome Film Simulation",
+      "Forte Chrome Recipe",
+      "Fortia Recipe",
+      "Fuji blog",
+      "Fuji X Weekly",
+      "Fuji X Weekly blog",
+      "Fujifilm",
+      "Fujifilm blog",
+      "Fujifilm Blogger",
+      "Fujifilm camera blog",
+      "Fujifilm Fortia",
+      "Fujifilm recipes",
+      "Kodak Elite Chrome",
+      "Multiple exposure",
+      "multiple exposure photography",
+      "night photography",
+      "Night Recipes",
+      "Photography blog",
+      "Tom Baumgaertel"
+    ],
+    "settings": [
+      {
+        "label": "Film Simulation",
+        "value": "Forte Chrome"
+      },
+      {
+        "label": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "label": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "label": "Color Chrome Effect",
+        "value": "Strong"
+      },
+      {
+        "label": "Color Chrome FX Blue",
+        "value": "Strong"
+      },
+      {
+        "label": "White Balance",
+        "value": "4600K, -9 Red & 0 Blue"
+      },
+      {
+        "label": "Highlight",
+        "value": "+2"
+      },
+      {
+        "label": "Shadow",
+        "value": "+2"
+      },
+      {
+        "label": "Color",
+        "value": "+4"
+      },
+      {
+        "label": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "label": "High ISO NR",
+        "value": "-4"
+      },
+      {
+        "label": "Clarity",
+        "value": "0"
+      },
+      {
+        "label": "ISO",
+        "value": "Auto, up to ISO 6400"
+      },
+      {
+        "label": "Exposure Compensation",
+        "value": "0 to +2/3 (typically), -1 to -3 for multiple exposures"
+      }
+    ],
+    "exampleImages": []
+  },
+  {
     "id": "fujixweekly:120346",
     "sourceUrl": "https://fujixweekly.com/2026/12/10/kodak-portra-160-v2-a-fujifilm-x-t6-film-simulation-recipe/",
     "title": "Kodak Portra 160 v2 — A Fujifilm X-T6 Film Simulation Recipe",

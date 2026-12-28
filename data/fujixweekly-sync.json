@@ -119319,7 +119319,35 @@
         "exampleImages": []
       },
       "imageParserVersion": 1
+    },
+    "120594": {
+      "sourceUrl": "https://fujixweekly.com/2026/12/28/review-fujifilm-instax-pal-2/",
+      "title": "Review: Fujifilm Instax PAL 2",
+      "publishedAt": "2026-12-28T01:44:01+00:00",
+      "modifiedAt": "2026-12-28T02:09:01+00:00",
+      "categories": [
+        "Uncategorized"
+      ],
+      "tags": [
+        "Camera blog",
+        "Fuji blog",
+        "Fuji X Weekly",
+        "Fuji X Weekly blog",
+        "Fujifilm",
+        "Fujifilm blog",
+        "Fujifilm Blogger",
+        "Fujifilm camera blog",
+        "Fujifilm Instax",
+        "Instax",
+        "Instax blog",
+        "Instax Camera",
+        "Instax Pal 2",
+        "Instax Review",
+        "Photography blog"
+      ],
+      "status": "not_recipe",
+      "recipeParserVersion": 3
     }
   },
-  "updatedAt": "2026-12-27T10:11:59.666Z"
+  "updatedAt": "2026-12-28T11:20:23.816Z"
 }

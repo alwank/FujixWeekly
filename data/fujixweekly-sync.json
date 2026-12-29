@@ -119347,7 +119347,316 @@
       ],
       "status": "not_recipe",
       "recipeParserVersion": 3
+    },
+    "120639": {
+      "sourceUrl": "https://fujixweekly.com/2026/12/28/fortia-xpro-a-fxw-early-access-recipe-for-the-fujifilm-x-t6/",
+      "title": "Fortia XPRO — A FXW Early Access Recipe for the Fujifilm X-T6",
+      "publishedAt": "2026-12-28T23:00:21+00:00",
+      "modifiedAt": "2026-12-28T23:00:23+00:00",
+      "categories": [
+        "Uncategorized"
+      ],
+      "tags": [
+        "Camera blog",
+        "Cross Process",
+        "Cross Process recipe",
+        "Early Access Recipe",
+        "Early-Access",
+        "Film Simulation",
+        "Film Simulation recipe",
+        "Forte Chrome",
+        "Forte Chrome Film Simulation",
+        "Forte Chrome Recipe",
+        "Fortia",
+        "Fuji X Weekly",
+        "Fuji X Weekly app",
+        "Fuji X Weekly blog",
+        "Fuji X Weekly film simulation",
+        "Fuji X Weekly Patron",
+        "Fuji X Weekly Recipe",
+        "Fujifilm",
+        "Fujifilm blog",
+        "Fujifilm Blogger",
+        "Fujifilm camera blog",
+        "Fujifilm X-T6"
+      ],
+      "status": "not_recipe",
+      "recipeParserVersion": 3
+    },
+    "120704": {
+      "sourceUrl": "https://fujixweekly.com/2026/12/28/kodak-gold-200-v3-a-fujifilm-x100vi-x-trans-v-film-simulation-recipe/",
+      "title": "Kodak Gold 200 v3 — A Fujifilm X100VI (X-Trans V) Film Simulation Recipe",
+      "publishedAt": "2026-12-28T23:00:17+00:00",
+      "modifiedAt": "2026-12-28T23:00:19+00:00",
+      "categories": [
+        "Uncategorized"
+      ],
+      "tags": [
+        "Camera blog",
+        "Film Simulation",
+        "Film Simulation recipe",
+        "Film Simulation Recipes",
+        "Fuji X Weekly",
+        "Fuji X Weekly blog",
+        "Fuji X Weekly film simulation",
+        "Fuji X Weekly Recipe",
+        "Fujifilm",
+        "Fujifilm blog",
+        "Fujifilm Blogger",
+        "Fujifilm camera blog",
+        "Fujifilm Reala Ace",
+        "Fujifilm X100VI",
+        "Fujifilm X100VI Recipe",
+        "Kodak Gold",
+        "Kodak Gold 200",
+        "Photography blog",
+        "Reala Ace",
+        "Reala Ace film simulation",
+        "Reala Ace Recipe"
+      ],
+      "status": "recipe",
+      "recipeParserVersion": 3,
+      "recipe": {
+        "id": "fujixweekly:120704",
+        "sourceUrl": "https://fujixweekly.com/2026/12/28/kodak-gold-200-v3-a-fujifilm-x100vi-x-trans-v-film-simulation-recipe/",
+        "title": "Kodak Gold 200 v3 — A Fujifilm X100VI (X-Trans V) Film Simulation Recipe",
+        "publishedAt": "2026-12-28T23:00:17+00:00",
+        "modifiedAt": "2026-12-28T23:00:19+00:00",
+        "cameraGeneration": "X-Trans V",
+        "categories": [
+          "Uncategorized"
+        ],
+        "tags": [
+          "Camera blog",
+          "Film Simulation",
+          "Film Simulation recipe",
+          "Film Simulation Recipes",
+          "Fuji X Weekly",
+          "Fuji X Weekly blog",
+          "Fuji X Weekly film simulation",
+          "Fuji X Weekly Recipe",
+          "Fujifilm",
+          "Fujifilm blog",
+          "Fujifilm Blogger",
+          "Fujifilm camera blog",
+          "Fujifilm Reala Ace",
+          "Fujifilm X100VI",
+          "Fujifilm X100VI Recipe",
+          "Kodak Gold",
+          "Kodak Gold 200",
+          "Photography blog",
+          "Reala Ace",
+          "Reala Ace film simulation",
+          "Reala Ace Recipe"
+        ],
+        "settings": [
+          {
+            "label": "Film Simulation",
+            "value": "Reala Ace"
+          },
+          {
+            "label": "Grain Effect",
+            "value": "Weak, Large"
+          },
+          {
+            "label": "Color Chrome Effect",
+            "value": "Strong"
+          },
+          {
+            "label": "Color Chrome FX Blue",
+            "value": "Off"
+          },
+          {
+            "label": "White Balance",
+            "value": "Shade, -4 Red & -3 Blue"
+          },
+          {
+            "label": "Dynamic Range",
+            "value": "DR400"
+          },
+          {
+            "label": "Highlight",
+            "value": "-2"
+          },
+          {
+            "label": "Shadow",
+            "value": "+1"
+          },
+          {
+            "label": "Color",
+            "value": "-3"
+          },
+          {
+            "label": "Sharpness",
+            "value": "-2"
+          },
+          {
+            "label": "High ISO NR",
+            "value": "-4"
+          },
+          {
+            "label": "Clarity",
+            "value": "-3"
+          },
+          {
+            "label": "ISO",
+            "value": "Auto, up to ISO 6400"
+          },
+          {
+            "label": "Exposure Compensation",
+            "value": "+2/3 to +1 (typically)"
+          }
+        ],
+        "exampleImages": [
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53632685151_28da45c7ac_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Green Girl – Buckeye, AZ – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53630322171_5c88c1a74d_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Yellow-Orange Flowers on a Green Bush – Buckeye, AZ – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53639974832_20e739c169_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Spring Trumpets – Buckeye, AZ – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53630862304_6f2effeec3_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Village Green Fountain – Buckeye, AZ – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53630965050_145348347e_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Spitting Lion – Buckeye, AZ – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53630965045_ee236e6c68_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Lion Spewing Water – Buckeye, AZ – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53629627327_7f21696aa6_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Lion Fountain – Buckeye, AZ – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53703633950_d8f075f323_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "No, No – Scottsdale, AZ – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53630519716_f721e01fd9_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Oleander Parking – Buckeye, AZ – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53629630662_52794e13f2_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Small Palm Frond – Buckeye, AZ – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53634626373_02329e662f_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Red Mustang – Buckeye, AZ – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53632902168_0c097d721c_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Bumper Stickers – Surprise, AZ – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53763955422_a3b61faa58_h.jpg?fit=1067%2C1600&ssl=1",
+            "alt": "",
+            "caption": "Red Chair with Flowers – El Segundo, CA – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53630967570_a5b19c7d52_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Yellow Flower & Tree Trunk – Buckeye, AZ – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53634750319_7d72e2b227_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Tree Trunk at a Park – Buckeye, AZ – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53634412236_0b4c6a0ac7_h.jpg?fit=1600%2C1068&ssl=1",
+            "alt": "",
+            "caption": "Neighborhood Trees & Partly Cloudy Sky – Buckeye, AZ – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53772240176_53d8846c21_h.jpg?fit=1599%2C1066&ssl=1",
+            "alt": "",
+            "caption": "Parking Garage Reflected – Los Angeles, CA – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53772664510_4963ead169_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Photo Potential – Los Angeles, CA – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53772297866_6ea0a09118_h.jpg?fit=1600%2C1068&ssl=1",
+            "alt": "",
+            "caption": "Paleta Cart – Los Angeles, CA – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53772240261_b25542832a_h.jpg?fit=1067%2C1600&ssl=1",
+            "alt": "",
+            "caption": "Toyota – Los Angeles, CA – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53772723810_0f10879016_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "First Order TIE Echelon – Anaheim, CA – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53771379917_2c6b0fb4cf_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Millenium Falcon – Anaheim, CA – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53765191914_efe1ed6f82_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Pier View – Manhattan Beach, CA – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53765057553_a80be239cc_h.jpg?fit=1067%2C1600&ssl=1",
+            "alt": "",
+            "caption": "Wave – Manhattan Beach, CA – Fujifilm X100VI"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53771411367_d7f3218efc_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Kodak Gold 200"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53772746690_f7f097ab9d_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Kodak Gold v2"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2024/06/53772654264_19be97c784_h.jpg?fit=1600%2C1067&ssl=1",
+            "alt": "",
+            "caption": "Kodak Gold 200 v3"
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2021/03/img_5106.jpg?fit=646%2C250&ssl=1",
+            "alt": "",
+            "caption": ""
+          },
+          {
+            "sourceUrl": "https://i0.wp.com/fujixweekly.com/wp-content/uploads/2020/11/apple-app-store-icon-1.png?fit=500%2C174&ssl=1",
+            "alt": "",
+            "caption": ""
+          }
+        ]
+      },
+      "imageParserVersion": 1
     }
   },
-  "updatedAt": "2026-12-28T11:20:23.816Z"
+  "updatedAt": "2026-12-29T10:53:27.418Z"
 }
